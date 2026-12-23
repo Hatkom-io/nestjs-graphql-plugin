@@ -30,18 +30,18 @@
     "flavoured-ids"
   ],
   "dependencies": {
-    "ts-morph": "^28.0.0"
+    "ts-morph": "^29.1.0"
   },
   "peerDependencies": {
     "typescript": ">=6.0.3"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.5.3",
-    "@semantic-release/changelog": "^6.0.3",
-    "@semantic-release/git": "^10.0.1",
-    "@semantic-release/github": "^10.3.5",
-    "@types/node": "^26.1.1",
-    "typescript": "^6.0.3"
+    "@biomejs/biome": "^2.6.12",
+    "@semantic-release/changelog": "^8.0.0",
+    "@semantic-release/git": "^12.0.0",
+    "@semantic-release/github": "^13.0.2",
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2"
   },
   "publishConfig": {
     "access": "public"
